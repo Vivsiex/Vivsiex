@@ -2,7 +2,7 @@
 Wanna help decorate my tree? :3 Also if you sign my ATA you can also tell me your favorite characters and songs! Hope I'll get to see your answers! (˶˃ ᵕ ˂˶)
 
 <img width="500" height="281" alt="Download" src="https://github.com/user-attachments/assets/2e6f192a-f9e5-49ab-a04b-6dc5c18bb20d" />
--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=d7geidoxggcquzmcmiq8qshec&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false">
