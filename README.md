@@ -11,7 +11,7 @@ Wanna help decorate my tree? :3 Also if you sign my ATA you can also tell me you
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Here you can see what I'm currently listening to on Spotify! I'm really into music :3 My favorite Musicians are Alex G, Fiona Apple, Portishead and Liana Flores! Fav Albums from each of these Artists are Headlights (Alex G), When the Pawn (Fiona Apple), Dummy (Portishead) and Flower of the Soul (Liana Flores) (◍•ᴗ•◍)
 
-౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ
+౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ౨ৎ
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
