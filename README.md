@@ -2,7 +2,6 @@
 Wanna help decorate my tree? :3 Also if you sign my ATA you can also tell me your favorite characters and songs! Hope I'll get to see your answers! (˶˃ ᵕ ˂˶)
 
 <p align="center">
-<img width="1452" height="980" alt="blood-splatter-on-transparent-background-free-png" src="https://github.com/user-attachments/assets/dc8066c7-e6f0-481c-97a6-7f7f74663705" />
 </p>
  
  <p align="center">
