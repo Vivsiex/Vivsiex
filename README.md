@@ -1,5 +1,8 @@
 ## I hope whoever is reading this is having a wonderful day!! (｡◕‿◕｡)♡
-<img width="220" height="123" alt="rize" src="https://github.com/user-attachments/assets/1e4224fd-fb84-4c15-a613-396665d5e7ac" /><img width="220" height="124" alt="anime" src="https://github.com/user-attachments/assets/f3b61bdd-317d-4492-ad58-4f875739e3cd" /><img width="220" height="114" alt="ken-kaneki" src="https://github.com/user-attachments/assets/258d7a70-fac1-4660-92d2-f4c86255f907" />
+<img width="220" height="125" alt="bem-vindo" src="https://github.com/user-attachments/assets/0eeab495-3947-4773-86ba-61c360dd1254" /><img width="220" height="123" alt="rize" src="https://github.com/user-attachments/assets/c9a6931e-b5a9-4d8c-94c0-e803a21782b2" /><img width="220" height="124" alt="anime" src="https://github.com/user-attachments/assets/9bea14e4-5586-43e2-8e85-c90149d2a18d" />
+
+
+
 
 
 
