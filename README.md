@@ -1,4 +1,6 @@
 ## I hope whoever is reading this is having a wonderful day!! (｡◕‿◕｡)♡
+<img width="220" height="124" alt="flower-sun" src="https://github.com/user-attachments/assets/010e1292-3eca-4f19-b776-a73de5bac611" />
+
 
 <!--
 **Vivsiex/Vivsiex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
