@@ -2,7 +2,7 @@
 Wanna help decorate my tree? :3 Also if you sign my ATA you can also tell me your favorite characters and songs! Hope I'll get to see your answers! (˶˃ ᵕ ˂˶)
 
 <p align="center">
-<img width="640" height="360" alt="pngtree-blood-powder-spray-png-image_3975881" src="https://github.com/user-attachments/assets/944f89c4-fe53-431f-99f8-cf990b15f9e7" />
+<img width="1452" height="980" alt="blood-splatter-on-transparent-background-free-png" src="https://github.com/user-attachments/assets/dc8066c7-e6f0-481c-97a6-7f7f74663705" />
 </p>
  
  <p align="center">
