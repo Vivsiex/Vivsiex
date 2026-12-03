@@ -1,6 +1,10 @@
 ## I hope whoever is reading this is having a wonderful day!! (｡◕‿◕｡)♡
 Wanna help decorate my tree? :3 Also if you sign my ATA you can also tell me your favorite characters and songs! Hope I'll get to see your answers! (˶˃ ᵕ ˂˶)
 
+<p align="center">
+<img width="640" height="360" alt="pngtree-blood-powder-spray-png-image_3975881" src="https://github.com/user-attachments/assets/944f89c4-fe53-431f-99f8-cf990b15f9e7" />
+</p>
+ 
  <p align="center">
     <img width="500" height="281" alt="Download" src="https://github.com/user-attachments/assets/2e6f192a-f9e5-49ab-a04b-6dc5c18bb20d" />
  </p>
